@@ -199,7 +199,7 @@ if poligono_subido:
     col1_graf,col2_graf,col3_graf,col4_graf = st.columns(4) #Criando 4 colunas para plotar os gráficos lado a lado
     tema_grafico = col1_graf.selectbox('Selecione o tema do gráfico', options = ['Embargos','Desmatamento','Terras Indígenas']) #Criando um selectbox para selecionar o tema do gráfico
     
-    if tema_grafico == 'Embargo': #Selecionando o tema do gráfico como Embargo
+    if tema_grafico == 'Embargos': #Selecionando o tema do gráfico como Embargos
         df_analisado = df_embargo # Selecionando o tema do gráfico como Embargo
     elif tema_grafico == 'Desmatamento': #Selecionando o tema do gráfico como Desmatamento
         df_analisado = df_desmat #Selecionando o tema do gráfico como Desmatamento
