@@ -23,7 +23,7 @@ raster_subido = st.sidebar.file_uploader('Escolha o raster a ser analisado (Mapb
 
 #DENOMINANDO VARIAVEIS PARA OS ARQUIVOS DE DADOS
 embargos = 'dados/embargos/embargos_ibama.parquet'
-desmatamentos = 'dados/mapbiomas_alertas/mapbiomas_alertas.parquet'
+desmatamentos = 'dados/mapbiomas_alertas/mapbiomas_ms_alertas.parquet'
 tis = 'dados/tis_poligonais/tis.parquet'
 
 #FNÇOES PARA ABRIR OS ARQUIVOS DE DADOS
